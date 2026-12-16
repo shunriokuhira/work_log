@@ -1,0 +1,5 @@
+# 改行コードを固定する（どの PC で clone しても同じになるように）
+* text=auto
+*.bat text eol=crlf
+*.cs  text eol=crlf
+*.md  text eol=crlf
