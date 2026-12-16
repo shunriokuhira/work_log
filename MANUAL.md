@@ -35,7 +35,7 @@
    git config user.email "xxxx+ユーザー名@users.noreply.github.com"
    git add .
    git commit -m "WorkLog 初版"
-   git remote add origin https://github.com/<ユーザー名>/work_log.git
+   git remote add origin https://github.com/shunriokuhira/work_log.git
    git push -u origin main
    ```
 
@@ -54,7 +54,7 @@ git push
 - Git が入っている場合：保存したいフォルダでコマンドプロンプトを開いて次を実行し、[2-1](#2-1-手順) の手順 3 へ進む
 
   ```bat
-  git clone https://github.com/<ユーザー名>/work_log.git
+  git clone https://github.com/shunriokuhira/work_log.git
   ```
 
 - Git が入っていない場合：ブラウザでリポジトリのページを開き、「Code」→「**Download ZIP**」を押す。

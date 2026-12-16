@@ -41,7 +41,7 @@ GitHub に公開した WorkLog を会社 PC で取得し、ビルドして起動
    git add .
    git status        # bin/ と dist/ が含まれていないことを確認する
    git commit -m "WorkLog 初版"
-   git remote add origin https://github.com/<ユーザー名>/work_log.git
+   git remote add origin https://github.com/shunriokuhira/work_log.git
    git push -u origin main
    ```
 
@@ -63,7 +63,7 @@ GitHub に公開した WorkLog を会社 PC で取得し、ビルドして起動
 3. 次を実行する
 
    ```bat
-   git clone https://github.com/<ユーザー名>/work_log.git
+   git clone https://github.com/shunriokuhira/work_log.git
    cd work_log
    ```
 
@@ -71,7 +71,7 @@ GitHub に公開した WorkLog を会社 PC で取得し、ビルドして起動
 
 ### 2-B. Git がない場合（ZIP でダウンロード）
 
-1. ブラウザで `https://github.com/<ユーザー名>/work_log` を開く
+1. ブラウザで `https://github.com/shunriokuhira/work_log` を開く
 2. 緑の「**Code**」ボタン →「**Download ZIP**」を押す
 3. ダウンロードした `work_log-main.zip` を右クリック →「プロパティ」
    → 下の方に「**許可する**」があればチェックして OK（ブロックの解除）
